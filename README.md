@@ -242,6 +242,7 @@ flowchart LR
 
 <br/>
 
+<!--
 ## Featured Projects
 
 <!--
@@ -284,6 +285,7 @@ flowchart LR
 
 <br/>
 
+-->
 ## Currently Exploring &amp; Building
 
 <table>
