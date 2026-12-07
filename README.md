@@ -1,20 +1,3 @@
-<!--
-  ================================================================
-  GITHUB PROFILE README: SETUP (delete this comment block after editing)
-  ================================================================
-  Find-and-replace these placeholders before publishing:
-
-    YOUR_GITHUB_USERNAME  ->  exact GitHub username (used by every stats widget)
-    YOUR_NAME             ->  display name (in the banner URLs, write spaces as %20, e.g. Jane%20Doe)
-    YOUR_LINKEDIN_ID      ->  the part after linkedin.com/in/
-    YOUR_EMAIL            ->  email address
-    YOUR_PORTFOLIO_URL    ->  full portfolio URL incl. https://  (delete the badge if none)
-    REPO_NAME_1..4        ->  real public repository names (Featured Projects section)
-
-  This file must be README.md in a PUBLIC repo named exactly like the username
-  (github.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME) to show on the profile.
-  ================================================================
--->
 
 <!-- ============================== HERO ============================== -->
 <p align="center">
@@ -24,7 +7,7 @@
 <h3 align="center">Python Full-Stack Developer | Generative AI | LLM Engineering | Backend &amp; Distributed Systems</h3>
 
 <p align="center">
-  <a href="https://github.com/YOUR_GITHUB_USERNAME">
+  <a href="https://github.com/RAHUL-CB25">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=560&height=40&lines=Python+Full-Stack+Developer;Generative+AI+Enthusiast;LLM+Engineering;RAG+%26+AI+Applications;Backend+Developer;Distributed+Systems+Enthusiast;Java+Backend+Developer" alt="Python Full-Stack Developer · Generative AI Enthusiast · LLM Engineering · RAG &amp; AI Applications · Backend Developer · Distributed Systems Enthusiast · Java Backend Developer" />
   </a>
 </p>
@@ -242,15 +225,14 @@ flowchart LR
 
 <br/>
 
-<!--
+<!-- ===================== FEATURED PROJECTS (hidden for now) =====================
 ## Featured Projects
 
-<!--
   PLACEHOLDER SECTION: fill in with REAL public repositories only.
   For each project: replace REPO_NAME_n, then edit the four lines under the card.
   Only mention RAG / LoRA / QLoRA / MCP if that repo's code or docs actually implement it.
   Delete any unused project block.
--->
+
 
 <table>
   <tr>
@@ -284,8 +266,8 @@ flowchart LR
 </table>
 
 <br/>
+==================================================================================== -->
 
--->
 ## Currently Exploring &amp; Building
 
 <table>
@@ -323,7 +305,7 @@ flowchart LR
   <a href="https://github.com/RAHUL-CB25"><img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://www.linkedin.com/in/rahul-raj-636693263/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:rahulcb.net@gmail.com"><img src="https://img.shields.io/badge/Email-6D28D9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-161B22?style=for-the-badge&logo=googlechrome&logoColor=A78BFA" alt="Portfolio" /></a>
+  <!-- <a href="YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-161B22?style=for-the-badge&logo=googlechrome&logoColor=A78BFA" alt="Portfolio" /></a> -->
 </p>
 
 <p align="center">
