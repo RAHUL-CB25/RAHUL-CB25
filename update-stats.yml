@@ -1,1 +1,47 @@
+name: Update README stats
 
+on:
+  schedule:
+    - cron: "0 */6 * * *"   # every 6 hours
+  workflow_dispatch:        # lets you run it by hand from the Actions tab
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch repo and commit counts
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: RAHUL-CB25
+        run: |
+          REPOS=$(gh api "users/$GH_USER" --jq '.public_repos')
+          COMMITS=$(gh api "search/commits?q=author:$GH_USER" --jq '.total_count')
+          echo "Repos: $REPOS  Commits: $COMMITS"
+          export REPOS COMMITS
+          python3 - <<'PY'
+          import os, re
+          u, r, c = os.environ["GH_USER"], os.environ["REPOS"], os.environ["COMMITS"]
+          badges = (
+              "<!-- STATS:START -->\n"
+              f'  <a href="https://github.com/{u}?tab=repositories"><img src="https://img.shields.io/badge/Total_Repos-{r}-6D28D9?style=for-the-badge&logo=github&logoColor=white&labelColor=161B22" alt="Total repos: {r}" /></a>\n'
+              f'  <img src="https://img.shields.io/badge/Total_Commits-{c}-6D28D9?style=for-the-badge&logo=git&logoColor=F05032&labelColor=161B22" alt="Total commits: {c}" />\n'
+              "<!-- STATS:END -->"
+          )
+          s = open("README.md", encoding="utf-8").read()
+          s = re.sub(r"<!-- STATS:START -->.*?<!-- STATS:END -->", badges, s, flags=re.S)
+          open("README.md", "w", encoding="utf-8").write(s)
+          PY
+
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet; then
+            git commit -am "Update README stats"
+            git push
+          fi
