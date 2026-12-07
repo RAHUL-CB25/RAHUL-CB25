@@ -23,10 +23,12 @@
   <img src="https://img.shields.io/badge/Focus-Python_·_Django_·_GenAI-6D28D9?style=flat-square&labelColor=161B22" alt="Focus: Python, Django, Generative AI" />
 </p>
 
-<!-- Live counts: pulled from the GitHub API on every view (cached a few hours by shields.io). Public data only. -->
+<!-- Counts below are refreshed automatically by .github/workflows/update-stats.yml. Keep the STATS markers. -->
 <p align="center">
-  <a href="https://github.com/RAHUL-CB25?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FRAHUL-CB25&query=%24.public_repos&label=Total%20Repos&style=for-the-badge&logo=github&logoColor=white&labelColor=161B22&color=6D28D9&cacheSeconds=3600" alt="Total public repositories" /></a>
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fcommits%3Fq%3Dauthor%3ARAHUL-CB25&query=%24.total_count&label=Total%20Commits&style=for-the-badge&logo=git&logoColor=F05032&labelColor=161B22&color=6D28D9&cacheSeconds=3600" alt="Total commits" />
+<!-- STATS:START -->
+  <a href="https://github.com/RAHUL-CB25?tab=repositories"><img src="https://img.shields.io/badge/Total_Repos-50-6D28D9?style=for-the-badge&logo=github&logoColor=white&labelColor=161B22" alt="Total repos: 50" /></a>
+  <img src="https://img.shields.io/badge/Total_Commits-120-6D28D9?style=for-the-badge&logo=git&logoColor=F05032&labelColor=161B22" alt="Total commits: 120" />
+<!-- STATS:END -->
 </p>
 
 <br/>
