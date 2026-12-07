@@ -1,4 +1,5 @@
 
+
 <!-- ============================== HERO ============================== -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,55:1E1B4B,100:6D28D9&height=210&section=header&text=Rahul-Raj&fontSize=46&fontColor=FFFFFF&fontAlignY=36&desc=Python%20Full-Stack%20%7C%20Generative%20AI%20%7C%20LLM%20Engineering&descSize=17&descAlignY=58&animation=fadeIn" width="100%" alt="rahul: Python Full-Stack Developer, Generative AI and LLM Engineering" />
@@ -20,6 +21,12 @@
   <img src="https://img.shields.io/badge/Software_Engineer-MountBlue_Technologies-6D28D9?style=flat-square&labelColor=161B22" alt="Software Engineer at MountBlue Technologies" />
   <img src="https://img.shields.io/badge/Location-Bengaluru,_India-6D28D9?style=flat-square&labelColor=161B22" alt="Bengaluru, India" />
   <img src="https://img.shields.io/badge/Focus-Python_·_Django_·_GenAI-6D28D9?style=flat-square&labelColor=161B22" alt="Focus: Python, Django, Generative AI" />
+</p>
+
+<!-- Live counts: pulled from the GitHub API on every view (cached a few hours by shields.io). Public data only. -->
+<p align="center">
+  <a href="https://github.com/RAHUL-CB25?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FRAHUL-CB25&query=%24.public_repos&label=Total%20Repos&style=for-the-badge&logo=github&logoColor=white&labelColor=161B22&color=6D28D9&cacheSeconds=3600" alt="Total public repositories" /></a>
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fcommits%3Fq%3Dauthor%3ARAHUL-CB25&query=%24.total_count&label=Total%20Commits&style=for-the-badge&logo=git&logoColor=F05032&labelColor=161B22&color=6D28D9&cacheSeconds=3600" alt="Total commits" />
 </p>
 
 <br/>
